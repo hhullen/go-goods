@@ -1,8 +1,7 @@
-module go-goods
+module github.com/hhullen/go-goods
 
 go 1.27.3
 
-require (
-	github.com/stretchr/testify v1.12.1 // indirect
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
-)
+require github.com/stretchr/testify v1.12.1
+
+require go.yaml.in/yaml/v3 v3.0.5 // indirect
